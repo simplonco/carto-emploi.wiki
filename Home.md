@@ -1,12 +1,26 @@
 Welcome to the carto-emploi wiki!
 
 
-Pistes d'amélioration du projet : 
+# Pistes d'amélioration du projet : 
 
-1. Nombre d'offres d'emploi : 
+## Nombre d'offres d'emploi : 
 
 Pole emploi parser only crawl page 1
 
-2. Requêtes
+
+## Mise à jour de la base de donnée
+
+Il est possible de manipuler postgres directement sur Heroku avec pg admin ou en SSH.
+Donc, on peut alimenter la base heroku directement via nos terminaux en lançant les scripts du parser.
+Par contre, comme y'a des soucis de connexion à la base de donnée (voir issue #25) dont j'ignore l'origine, je garde dans un coin qu'on peut faire des exports de la base locale vers celle sur heroku.
+
+Voir la doc
+
+    https://devcenter.heroku.com/articles/heroku-postgres-import-export
+    http://www.postgresql.org/docs/9.1/interactive/backup-dump.html
+
+
+
+## Requêtes
 
 * Utiliser QuotaGuard pour contrer le problème de limitations des requêtes envoyées à Geocoder 
