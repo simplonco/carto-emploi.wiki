@@ -32,4 +32,4 @@ Voir la doc
 ## Source de données
 
 Les données Pole Emploi sont désormais accessibles via http://www.emploi-store-dev.fr/portail-developpeur/donneesdoctechnique;jsessionid=C1iCvp_4lTnhIMhqjbKAgu-aJbCluBVwbp7T3L4aqVlJB15KJfX-!-1026474708#
-https://www.data.gouv.fr/fr/organizations/pole-emploi/#datasets
+ou également sur le site Open Data : https://www.data.gouv.fr/fr/organizations/pole-emploi/#datasets
