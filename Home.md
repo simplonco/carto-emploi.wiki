@@ -1,5 +1,9 @@
 Welcome to the carto-emploi wiki!
 
+## Recherche par métiers
+La liste des intitulés pour un code rome, par exemple M1805 est assez longue https://candidat.pole-emploi.fr/candidat/rechercheoffres/avancee/selectionappellation/A__DEPARTEMENT_75___P__________INDIFFERENT_________________M1805______
+
+
 
 # Pistes d'amélioration du projet : 
 
